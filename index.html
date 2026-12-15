@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#07111f">
+  <meta name="theme-color" content="#04050c">
   <meta name="author" content="Ibrahim Amin">
-  <meta name="description" content="Ibrahim Amin, also known as ibrahim057 and 057ibrahim, is an independent software developer building with C++, Python and Android, with interests in cybersecurity, reverse engineering and embedded systems.">
+  <meta name="description" content="Ibrahim Amin, also known as ibrahim057 and 057ibrahim, is an independent full-stack software developer building with C++ and Python, with interests in Android, cybersecurity, reverse engineering and embedded systems.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://057ibrahim.github.io/">
 
@@ -16,13 +16,19 @@
   <meta property="og:type" content="profile">
   <meta property="og:site_name" content="IBRAHIM.AMIN">
   <meta property="og:title" content="Ibrahim Amin | Software Developer &amp; Engineer">
-  <meta property="og:description" content="Ibrahim Amin (ibrahim057 / 057ibrahim) is an independent software developer building with C++ and exploring cybersecurity, reverse engineering, embedded systems and automotive technology.">
+  <meta property="og:description" content="Ibrahim Amin (ibrahim057 / 057ibrahim) is a full-stack software developer building with C++ and Python and exploring cybersecurity, reverse engineering, embedded systems and automotive technology.">
   <meta property="og:url" content="https://057ibrahim.github.io/">
+  <meta property="og:image" content="https://057ibrahim.github.io/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ibrahim Amin, software developer: C++, cybersecurity, reverse engineering and embedded systems">
   <meta property="profile:first_name" content="Ibrahim">
   <meta property="profile:last_name" content="Amin">
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://057ibrahim.github.io/assets/og-image.png">
+  <meta name="twitter:image:alt" content="Ibrahim Amin, software developer: C++, cybersecurity, reverse engineering and embedded systems">
   <meta name="twitter:title" content="Ibrahim Amin | Software Developer &amp; Engineer">
-  <meta name="twitter:description" content="Ibrahim Amin (ibrahim057 / 057ibrahim) — software development with C++, cybersecurity, reverse engineering and embedded systems.">
+  <meta name="twitter:description" content="Ibrahim Amin (ibrahim057 / 057ibrahim) — full-stack software development with C++ and Python, cybersecurity, reverse engineering and embedded systems.">
 
   <script type="application/ld+json">
   {
@@ -35,13 +41,14 @@
       "name": "Ibrahim Amin",
       "alternateName": ["IBRAHIM.AMIN", "ibrahim057", "Ibrahim Amin057", "057ibrahim"],
       "url": "https://057ibrahim.github.io/",
-      "jobTitle": "Independent Software Developer",
-      "description": "Ibrahim Amin is an independent software developer building with C++ and Python, developing Android and embedded projects, and studying cybersecurity and reverse engineering.",
+      "image": "https://057ibrahim.github.io/assets/og-image.png",
+      "jobTitle": "Independent Full-Stack Software Developer",
+      "description": "Ibrahim Amin is an independent full-stack software developer building with C++ and Python, developing Android and embedded projects, and studying cybersecurity and reverse engineering.",
       "sameAs": [
         "https://github.com/057ibrahim",
         "https://www.linkedin.com/in/ibrahim057"
       ],
-      "knowsAbout": ["Software development", "C++ development", "Python", "Android development", "Cybersecurity", "Reverse engineering", "Embedded systems", "ESP32", "Automotive diagnostics", "OBD-II", "Electronics"]
+      "knowsAbout": ["Software development", "Full-stack development", "C++ development", "Python", "Android development", "Cybersecurity", "Reverse engineering", "Embedded systems", "ESP32", "Automotive diagnostics", "OBD-II", "Electronics"]
     }
   }
   </script>
@@ -51,11 +58,14 @@
   <title>Ibrahim Amin | Software Developer &amp; Engineer</title>
 </head>
 <body>
+  <a class="skip" href="#about">Skip to content</a>
+  <canvas id="lab3d" aria-hidden="true"></canvas>
+  <canvas id="scene" aria-hidden="true"></canvas>
   <header class="site-header">
     <a class="brand" href="#home" aria-label="Ibrahim Amin home">IBRAHIM<span>.AMIN</span></a>
     <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
     <nav class="nav" id="siteNav" aria-label="Main navigation">
-      <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#roadmap">Roadmap</a><a href="#contact">Contact</a>
+      <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#security">Security</a><a href="#roadmap">Roadmap</a><a href="#contact">Contact</a><a class="wa-nav" id="waNav" href="#contact">WhatsApp</a>
     </nav>
   </header>
 
@@ -63,53 +73,62 @@
     <section class="hero section" id="home">
       <div class="hero-copy">
         <p class="eyebrow">Independent developer · Engineer · Innovator</p>
-        <h1>Ibrahim Amin<br><span>Software Developer &amp; Engineer</span></h1>
-        <p class="lead">Ibrahim Amin — also known online as ibrahim057 and 057ibrahim — is an independent software developer building technology with C++ and Python. My work and learning interests include Android development, cybersecurity, reverse engineering, embedded systems and automotive technology.</p>
-        <div class="actions"><a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a><a class="button secondary" href="#contact">Get in touch</a></div>
-        <div class="chips" aria-label="Technologies"><span>C++</span><span>Python</span><span>Android</span><span>ESP32</span><span>Cybersecurity</span></div>
+        <h1>Ibrahim Amin<br><span>Full-Stack Software Developer</span><small><i>|</i> C++ and Python Developer <i>|</i> Cybersecurity &amp; Reverse Engineering</small></h1>
+        <p class="lead">I build software solutions across frontend and backend development, work with C++ and Python, and investigate how software works internally through cybersecurity and reverse engineering. Also known online as ibrahim057 and 057ibrahim, I work on Android, embedded systems and automotive technology.</p>
+        <div class="actions"><a class="button primary" href="#projects">Explore the laboratory <span aria-hidden="true">↗</span></a><a class="button secondary" href="#contact">Get in touch</a></div>
+        <div class="chips" aria-label="Technologies"><span>C++</span><span>Python</span><span>JavaScript</span><span>Android</span><span>ESP32</span><span>Cybersecurity</span></div>
       </div>
-      <aside class="identity-card">
-        <p class="eyebrow">Developer identity</p>
-        <div class="monogram">IA<span>.</span></div>
-        <h2>IBRAHIM AMIN</h2>
-        <p class="muted">SOFTWARE · SYSTEMS · INNOVATION</p>
-        <div class="identity-grid">
-          <div><b>Software</b><small>Desktop & mobile</small></div>
-          <div><b>Security</b><small>Reverse engineering</small></div>
-          <div><b>Hardware</b><small>Embedded systems</small></div>
-          <div><b>Automotive</b><small>Vehicle diagnostics</small></div>
-        </div>
-      </aside>
+      <div class="holo-stack">
+        <aside class="holo-panel mod-list" aria-label="Laboratory modules">
+          <p class="eyebrow">Lab modules · live status</p>
+          <button type="button" data-open="buildpilot-ai"><b>BuildPilot AI</b><em>In development</em></button>
+          <button type="button" data-open="cinematix"><b>CINEMATIX</b><em>In development</em></button>
+          <button type="button" data-open="ibrahim-s-auto"><b>Ibrahim's Auto</b><em>Development roadmap</em></button>
+          <button type="button" data-open="rea-reverse-engineering-anything"><b>REA</b><em>Learning &amp; research</em></button>
+        </aside>
+        <aside class="holo-panel identity-card">
+          <p class="eyebrow">Developer identity</p>
+          <div class="monogram">IA<span>.</span></div>
+          <h2>IBRAHIM AMIN</h2>
+          <p class="muted">SOFTWARE · SYSTEMS · INNOVATION</p>
+          <div class="identity-grid"><div><b>Full-stack</b><small>Frontend &amp; backend</small></div><div><b>Security</b><small>Reverse engineering</small></div><div><b>Systems</b><small>C++ &amp; embedded</small></div><div><b>Automotive</b><small>Vehicle diagnostics</small></div></div>
+        </aside>
+      </div>
     </section>
-
     <section class="section" id="about">
       <p class="eyebrow">01 / About</p>
-      <h2 class="section-title">Ibrahim Amin — software development, C++ and cybersecurity.</h2>
+      <h2 class="section-title">Ibrahim Amin — software development, C++, Python and cybersecurity.</h2>
+      <p class="role-line">Full-Stack Software Developer | C++ and Python Developer | Cybersecurity &amp; Reverse Engineering</p>
       <p class="section-intro">I’m Ibrahim Amin, an independent software developer and engineer. I also use ibrahim057 on LinkedIn and 057ibrahim on GitHub. I focus on building software with C++, Python and Android technologies while developing my knowledge of cybersecurity, reverse engineering, embedded systems and automotive electronics.</p>
       <div class="three-grid">
-        <article class="info-card"><div class="card-icon">⌨</div><h3>Software development</h3><p>Applications, programming, architecture and product development.</p></article>
+        <article class="info-card"><div class="card-icon">⌨</div><h3>Full-stack development</h3><p>Frontend and backend work: this portfolio's HTML, CSS and JavaScript, and a Python and PostgreSQL backend in BuildPilot AI.</p></article>
         <article class="info-card"><div class="card-icon">⌘</div><h3>Cybersecurity</h3><p>Reverse engineering, executable analysis and understanding software internals.</p></article>
-        <article class="info-card"><div class="card-icon">ϟ</div><h3>Engineering</h3><p>Microcontrollers, PCB design, embedded systems and automotive electronics.</p></article>
+        <article class="info-card"><div class="card-icon">ϟ</div><h3>Engineering</h3><p>C++ and Python applications, microcontrollers, embedded systems and automotive electronics.</p></article>
+      </div>
+      <div class="about-split">
+        <div class="holo-panel"><p class="eyebrow">Professional profile</p><ul class="tick"><li>Software development and product engineering</li><li>Frontend and backend development</li><li>C++ and Python application development</li><li>Software architecture and problem-solving</li><li>Cybersecurity and reverse engineering</li><li>Embedded software and automotive technology</li><li>Research and experimentation</li></ul></div>
+        <div class="holo-panel"><p class="eyebrow">How I approach building software</p><p class="muted">The method I follow on my own and independent projects:</p><ol class="steps"><li><b>Understand</b> the requirements</li><li><b>Design</b> the system</li><li><b>Implement</b> the functionality</li><li><b>Test and debug</b></li><li><b>Improve</b> performance and reliability</li></ol></div>
       </div>
     </section>
 
     <section class="section" id="projects">
       <p class="eyebrow">02 / Selected work</p>
       <h2 class="section-title">Ideas becoming products.</h2>
-      <p class="section-intro">A selection of software, electronics and embedded-systems projects, experiments and learning work. Status descriptions are deliberately cautious; project evidence and testing should be added as each project matures.</p>
+      <p class="section-intro">Each project is an engineering module: open one to inspect its overview, technologies, status and roadmap. These are software, electronics and embedded-systems projects, experiments and learning work. Status descriptions are deliberately cautious; project evidence and testing should be added as each project matures.</p>
       <div class="project-grid">
-        <article class="project-card"><div class="project-top"><span class="category">Desktop · C++</span><span class="status">In development</span></div><div class="project-icon">▣</div><h3>CINEMATIX</h3><p>A Windows-first professional video editing application with an original interface and ambitious editing capabilities.</p><div class="chips"><span>C++</span><span>Qt</span><span>CMake</span></div></article>
-        <article class="project-card"><div class="project-top"><span class="category">Android · Automotive</span><span class="status">Development roadmap</span></div><div class="project-icon">⌁</div><h3>Ibrahims Auto</h3><p>An Android automotive diagnostic application targeting generic ELM327 adapters. The prototype has been built and installed for testing; the roadmap includes scan history, adapter capability checks and clearer diagnostic explanations. One recorded Mode 03 test returned zero decoded codes, which does not establish full vehicle or code coverage.</p><div class="chips"><span>Kotlin</span><span>Android</span><span>OBD-II</span></div></article>
-        <article class="project-card"><div class="project-top"><span class="category">Embedded systems</span><span class="status">Prototype</span></div><div class="project-icon">ϟ</div><h3>ESP32 Automotive Diagnostics</h3><p>Vehicle communication experiments using ESP32, CAN bus, K-Line and automotive diagnostic interfaces.</p><div class="chips"><span>ESP32</span><span>CAN</span><span>KiCad</span></div></article>
-        <article class="project-card"><div class="project-top"><span class="category">Cybersecurity</span><span class="status">Learning & research</span></div><div class="project-icon">⌕</div><h3>REA — Reverse Engineering Anything</h3><p>A practical learning journey into executable analysis, assembly language, static analysis and software internals.</p><div class="chips"><span>C++</span><span>Assembly</span><span>Static analysis</span></div></article>
-        <article class="project-card"><div class="project-top"><span class="category">Software application</span><span class="status">Existing project</span></div><div class="project-icon">▤</div><h3>Plagiarism System</h3><p>A document similarity and plagiarism detection project. Its described workflow accepts submissions, queues processing, compares documents against a database and flags groups of similar submissions. Current priority: launching and testing the existing application on Windows.</p><div class="chips"><span>Software</span><span>Document analysis</span></div></article>
-        <article class="project-card"><div class="project-top"><span class="category">Game development</span><span class="status">Future plan</span></div><div class="project-icon">◈</div><h3>Multiplayer Game</h3><p>A future multiplayer action game project, following the first major software product milestone.</p><div class="chips"><span>C++</span><span>Game systems</span></div></article>
-        <article class="project-card"><div class="project-top"><span class="category">Image editing · Android</span><span class="status">Concept / prototype work</span></div><div class="project-icon">✧</div><h3>Retouch AI Local</h3><p>Image-editing concept and prototype work exploring background replacement, object removal and changing a subject's placement or direction, with an emphasis on a more complete editor-style workflow.</p><div class="chips"><span>Android Studio</span><span>Image editing</span><span>UI design</span></div></article>
-        <article class="project-card"><div class="project-top"><span class="category">Embedded · Arduino</span><span class="status">Prototype / testing</span></div><div class="project-icon">♨</div><h3>DHT11 Fan & Buzzer Controller</h3><p>An Arduino control experiment using a DHT11 temperature sensor, a relay-driven 12 V fan and a 5 V buzzer. The intended behavior includes two beeps when the fan switches on or off, with serial status output.</p><div class="chips"><span>Arduino</span><span>DHT11</span><span>Relay</span><span>C/C++</span></div></article>
-        <article class="project-card"><div class="project-top"><span class="category">Programming · Windows</span><span class="status">Learning / practice</span></div><div class="project-icon">&lt;/&gt;</div><h3>C++ Development Environment</h3><p>A Windows development setup using GCC/G++, GDB and VS Code, alongside practical exercises in C++ fundamentals, building, running and debugging programs.</p><div class="chips"><span>C++</span><span>GCC/G++</span><span>GDB</span><span>VS Code</span></div></article>
-        <article class="project-card"><div class="project-top"><span class="category">Python · Telegram</span><span class="status">Simulation / evaluation</span></div><div class="project-icon">◉</div><h3>Crash-Game Simulator & Prediction Tracker</h3><p>A Python Telegram bot experiment for simulated crash-game rounds. Its evaluation approach logs predictions before outcomes and compares reported hit rates with a simple baseline; it is a simulation project, not a betting tool.</p><div class="chips"><span>Python</span><span>Telegram Bot API</span><span>Statistics</span></div></article>
+        <article class="project-card" id="mod-buildpilot-ai" data-id="buildpilot-ai" data-roadmap="Under development; no release is claimed."><div class="project-top"><span class="category">SaaS · Python</span><span class="status">In development</span></div><div class="project-icon">◇</div><h3>BuildPilot AI</h3><p>An AI-powered software development platform currently under development, with a Python and PostgreSQL backend. It is not released; features are added as they are built and tested.</p><div class="chips"><span>Python</span><span>PostgreSQL</span></div><button class="open-mod" type="button" aria-haspopup="dialog">Open module <span aria-hidden="true">→</span></button></article>
+        <article class="project-card" id="mod-cinematix" data-id="cinematix" data-roadmap="Build order: CINEMATIX first, then the multiplayer game, then operating-system development."><div class="project-top"><span class="category">Desktop · C++</span><span class="status">In development</span></div><div class="project-icon">▣</div><h3>CINEMATIX</h3><p>A Windows-first professional video editing application with an original interface and ambitious editing capabilities.</p><div class="chips"><span>C++</span><span>Qt</span><span>CMake</span></div><button class="open-mod" type="button" aria-haspopup="dialog">Open module <span aria-hidden="true">→</span></button></article>
+        <article class="project-card" id="mod-ibrahim-s-auto" data-id="ibrahim-s-auto" data-roadmap="Status: development roadmap. The prototype is built around generic ELM327 adapters."><div class="project-top"><span class="category">Android · Automotive</span><span class="status">Development roadmap</span></div><div class="project-icon">⌁</div><h3>Ibrahim's Auto</h3><p>An Android automotive diagnostic application targeting generic ELM327 adapters. The prototype has been built and installed for testing; the roadmap includes scan history, adapter capability checks and clearer diagnostic explanations. One recorded Mode 03 test returned zero decoded codes, which does not establish full vehicle or code coverage.</p><div class="chips"><span>Kotlin</span><span>Android</span><span>OBD-II</span></div><button class="open-mod" type="button" aria-haspopup="dialog">Open module <span aria-hidden="true">→</span></button></article>
+        <article class="project-card" id="mod-esp32-automotive-diagnostics" data-id="esp32-automotive-diagnostics"><div class="project-top"><span class="category">Embedded systems</span><span class="status">Prototype</span></div><div class="project-icon">ϟ</div><h3>ESP32 Automotive Diagnostics</h3><p>Vehicle communication experiments using ESP32, CAN bus, K-Line and automotive diagnostic interfaces.</p><div class="chips"><span>ESP32</span><span>CAN</span><span>KiCad</span></div><button class="open-mod" type="button" aria-haspopup="dialog">Open module <span aria-hidden="true">→</span></button></article>
+        <article class="project-card" id="mod-rea-reverse-engineering-anything" data-id="rea-reverse-engineering-anything"><div class="project-top"><span class="category">Cybersecurity</span><span class="status">Learning & research</span></div><div class="project-icon">⌕</div><h3>REA — Reverse Engineering Anything</h3><p>A practical learning journey into executable analysis, assembly language, static analysis and software internals.</p><div class="chips"><span>C++</span><span>Assembly</span><span>Static analysis</span></div><button class="open-mod" type="button" aria-haspopup="dialog">Open module <span aria-hidden="true">→</span></button></article>
+        <article class="project-card" id="mod-plagiarism-system" data-id="plagiarism-system"><div class="project-top"><span class="category">Software application</span><span class="status">Existing project</span></div><div class="project-icon">▤</div><h3>Plagiarism System</h3><p>A document similarity and plagiarism detection project. Its described workflow accepts submissions, queues processing, compares documents against a database and flags groups of similar submissions. Current priority: launching and testing the existing application on Windows.</p><div class="chips"><span>Software</span><span>Document analysis</span></div><button class="open-mod" type="button" aria-haspopup="dialog">Open module <span aria-hidden="true">→</span></button></article>
+        <article class="project-card" id="mod-multiplayer-game" data-id="multiplayer-game" data-roadmap="Planned after CINEMATIX."><div class="project-top"><span class="category">Game development</span><span class="status">Future plan</span></div><div class="project-icon">◈</div><h3>Multiplayer Game</h3><p>A future multiplayer action game project, following the first major software product milestone.</p><div class="chips"><span>C++</span><span>Game systems</span></div><button class="open-mod" type="button" aria-haspopup="dialog">Open module <span aria-hidden="true">→</span></button></article>
+        <article class="project-card" id="mod-retouch-ai-local" data-id="retouch-ai-local"><div class="project-top"><span class="category">Image editing · Android</span><span class="status">Concept / prototype work</span></div><div class="project-icon">✧</div><h3>Retouch AI Local</h3><p>Image-editing concept and prototype work exploring background replacement, object removal and changing a subject's placement or direction, with an emphasis on a more complete editor-style workflow.</p><div class="chips"><span>Android Studio</span><span>Image editing</span><span>UI design</span></div><button class="open-mod" type="button" aria-haspopup="dialog">Open module <span aria-hidden="true">→</span></button></article>
+        <article class="project-card" id="mod-dht11-fan-buzzer-controller" data-id="dht11-fan-buzzer-controller"><div class="project-top"><span class="category">Embedded · Arduino</span><span class="status">Prototype / testing</span></div><div class="project-icon">♨</div><h3>DHT11 Fan & Buzzer Controller</h3><p>An Arduino control experiment using a DHT11 temperature sensor, a relay-driven 12 V fan and a 5 V buzzer. The intended behavior includes two beeps when the fan switches on or off, with serial status output.</p><div class="chips"><span>Arduino</span><span>DHT11</span><span>Relay</span><span>C/C++</span></div><button class="open-mod" type="button" aria-haspopup="dialog">Open module <span aria-hidden="true">→</span></button></article>
+        <article class="project-card" id="mod-c-development-environment" data-id="c-development-environment"><div class="project-top"><span class="category">Programming · Windows</span><span class="status">Learning / practice</span></div><div class="project-icon">&lt;/&gt;</div><h3>C++ Development Environment</h3><p>A Windows development setup using GCC/G++, GDB and VS Code, alongside practical exercises in C++ fundamentals, building, running and debugging programs.</p><div class="chips"><span>C++</span><span>GCC/G++</span><span>GDB</span><span>VS Code</span></div><button class="open-mod" type="button" aria-haspopup="dialog">Open module <span aria-hidden="true">→</span></button></article>
+        <article class="project-card" id="mod-crash-game-simulator-prediction-tracker" data-id="crash-game-simulator-prediction-tracker"><div class="project-top"><span class="category">Python · Telegram</span><span class="status">Simulation / evaluation</span></div><div class="project-icon">◉</div><h3>Crash-Game Simulator & Prediction Tracker</h3><p>A Python Telegram bot experiment for simulated crash-game rounds. Its evaluation approach logs predictions before outcomes and compares reported hit rates with a simple baseline; it is a simulation project, not a betting tool.</p><div class="chips"><span>Python</span><span>Telegram Bot API</span><span>Statistics</span></div><button class="open-mod" type="button" aria-haspopup="dialog">Open module <span aria-hidden="true">→</span></button></article>
       </div>
-      <article class="future-card"><p class="eyebrow">Long-term ambition</p><h3>Operating system development</h3><p>A future low-level systems engineering project, planned after CINEMATIX and the game project.</p></article>
+      <article class="project-card future-card" id="mod-operating-system-development" data-id="operating-system-development" data-roadmap="Planned after CINEMATIX and the multiplayer game."><div class="project-top"><span class="category">Systems engineering</span><span class="status">Long-term ambition</span></div><div class="project-icon">⌬</div><h3>Operating system development</h3><p>A future low-level systems engineering project, planned after CINEMATIX and the game project.</p><button class="open-mod" type="button" aria-haspopup="dialog">Open module <span aria-hidden="true">→</span></button></article>
     </section>
 
     <section class="section" id="skills">
@@ -118,16 +137,58 @@
       <p class="section-intro">Technologies used or explored across the listed projects. This is a working toolkit, not a claim of expert-level proficiency in every area.</p>
       <div class="skills-grid">
         <article class="info-card"><h3>Programming</h3><div class="chips"><span>C++</span><span>Python</span><span>JavaScript</span><span>Kotlin</span></div></article>
-        <article class="info-card"><h3>Development tools</h3><div class="chips"><span>VS Code</span><span>Qt Creator</span><span>CMake</span><span>Android Studio</span><span>Git</span></div></article>
-        <article class="info-card"><h3>Systems & security</h3><div class="chips"><span>Assembly</span><span>Reverse engineering</span><span>Static analysis</span><span>Windows</span><span>Linux</span></div></article>
-        <article class="info-card"><h3>Hardware & automotive</h3><div class="chips"><span>ESP32</span><span>Arduino</span><span>KiCad</span><span>CAN bus</span><span>K-Line</span><span>OBD-II</span></div></article>
+        <article class="info-card"><h3>Development &amp; engineering</h3><div class="chips"><span>HTML</span><span>CSS</span><span>Qt Creator</span><span>CMake</span><span>Git</span><span>VS Code</span><span>Android Studio</span></div></article>
+        <article class="info-card"><h3>Systems &amp; cybersecurity</h3><div class="chips"><span>Assembly</span><span>Reverse engineering</span><span>Static analysis</span><span>Binary analysis</span><span>Windows</span><span>Linux</span></div></article>
+        <article class="info-card"><h3>Embedded &amp; automotive</h3><div class="chips"><span>ESP32</span><span>Arduino</span><span>KiCad</span><span>CAN bus</span><span>K-Line</span><span>OBD-II</span></div></article>
       </div>
     </section>
+
+    <section class="section" id="security">
+      <p class="eyebrow">Security &amp; reverse engineering</p>
+      <h2 class="section-title">Reading software from the inside.</h2>
+      <p class="section-intro">I study executable analysis, assembly language, static analysis and software internals through the REA project. This is a learning and research focus: no security certifications or professional penetration-testing experience are claimed.</p>
+      <div class="ws" id="ws">
+        <div class="ws-bar"><i></i><i></i><i></i><span>illustrative-analysis.workbench</span><span class="ws-tag">ILLUSTRATIVE · NOT A REAL EXECUTABLE</span></div>
+        <div class="ws-tabs" role="tablist" aria-label="Analysis views">
+          <button role="tab" aria-selected="true" aria-controls="p-asm" id="t-asm">Source ↔ Assembly</button>
+          <button role="tab" aria-selected="false" aria-controls="p-cg" id="t-cg" tabindex="-1">Call graph</button>
+          <button role="tab" aria-selected="false" aria-controls="p-pipe" id="t-pipe" tabindex="-1">Analysis pipeline</button>
+        </div>
+        <div class="ws-panel" id="p-asm" role="tabpanel" aria-labelledby="t-asm">
+          <div class="re-lab">
+            <pre class="re-src" aria-label="C source"><span tabindex="0" data-l="1">int add(int a, int b) {</span><span tabindex="0" data-l="2">    return a + b;</span><span tabindex="0" data-l="3">}</span></pre>
+            <pre class="re-asm" aria-label="Assembly"><span data-l="1">add:
+    push rbp
+    mov  rbp, rsp
+    mov  [rbp-4], edi
+    mov  [rbp-8], esi</span><span data-l="2">    mov  edx, [rbp-4]
+    mov  eax, [rbp-8]
+    add  eax, edx</span><span data-l="3">    pop  rbp
+    ret</span></pre>
+          </div>
+          <p class="form-note">Hover or focus a C line to highlight the instructions it typically maps to (GCC, -O0, x86-64).</p>
+        </div>
+        <div class="ws-panel" id="p-cg" role="tabpanel" aria-labelledby="t-cg" hidden>
+          <svg viewBox="0 0 560 210" class="cg" role="img" aria-label="Illustrative call graph: main calls read_input, validate and add; validate calls check_range">
+            <g class="edges"><path d="M280 40 L110 105"/><path d="M280 40 L280 105"/><path d="M280 40 L450 105"/><path d="M280 105 L280 170"/></g>
+            <g class="nodes"><g tabindex="0" data-n="main" transform="translate(280 30)"><rect x="-48" y="-16" width="96" height="32" rx="8"/><text>main</text></g><g tabindex="0" data-n="read_input" transform="translate(110 105)"><rect x="-58" y="-16" width="116" height="32" rx="8"/><text>read_input</text></g><g tabindex="0" data-n="validate" transform="translate(280 105)"><rect x="-52" y="-16" width="104" height="32" rx="8"/><text>validate</text></g><g tabindex="0" data-n="add" transform="translate(450 105)"><rect x="-40" y="-16" width="80" height="32" rx="8"/><text>add</text></g><g tabindex="0" data-n="check_range" transform="translate(280 178)"><rect x="-66" y="-16" width="132" height="32" rx="8"/><text>check_range</text></g></g>
+          </svg>
+          <p class="form-note" id="cgNote" role="status">Static analysis builds relationship maps like this from a binary. Select a function to read what its role would be in this made-up example.</p>
+        </div>
+        <div class="ws-panel" id="p-pipe" role="tabpanel" aria-labelledby="t-pipe" hidden>
+          <ol class="pipe">
+            <li><button type="button" class="on" data-s="0">Source</button></li><li><button type="button" data-s="1">Compiler</button></li><li><button type="button" data-s="2">Binary</button></li><li><button type="button" data-s="3">Disassembler</button></li><li><button type="button" data-s="4">Analyst</button></li>
+          </ol>
+          <p class="pipe-text" id="pipeText" role="status">Human-readable source code describes what the program should do.</p>
+        </div>
+      </div>
+      </section>
 
     <section class="section" id="roadmap">
       <p class="eyebrow">04 / Long-term vision</p>
       <h2 class="section-title">A vision built step by step.</h2>
       <div class="roadmap">
+        <article><span>▶</span><div><h3>BuildPilot AI</h3><p>AI-powered software development platform.</p><small>In development</small></div></article>
         <article><span>01</span><div><h3>CINEMATIX</h3><p>Build a professional video editing application.</p><small>First major product</small></div></article>
         <article><span>02</span><div><h3>Multiplayer game</h3><p>Progress into advanced game development and systems.</p><small>Second major project</small></div></article>
         <article><span>03</span><div><h3>Operating system</h3><p>Explore low-level systems engineering and OS development.</p><small>Long-term project</small></div></article>
@@ -143,16 +204,33 @@
         <a href="https://github.com/057ibrahim" target="_blank" rel="noopener noreferrer"><span>⌘</span><span>GitHub · 057ibrahim ↗</span></a>
         <a href="https://www.linkedin.com/in/ibrahim057" target="_blank" rel="noopener noreferrer"><span>in</span><span>LinkedIn · ibrahim057 ↗</span></a>
       </div>
-      <form class="contact-form" id="contactForm">
-        <h3>Send me a message</h3>
-        <div class="form-row"><label>Your name<input name="name" autocomplete="name" required></label><label>Your email<input name="email" type="email" autocomplete="email" required></label></div>
-        <label>Your message<textarea name="message" rows="5" required></textarea></label>
-        <button class="button primary" type="submit">Prepare email message ↗</button>
-        <p class="form-note" id="formNote" aria-live="polite">This form opens your email application; it does not send or store messages on this website.</p>
+      <form class="contact-form wa-form" id="waForm" novalidate>
+        <h3>Message me on WhatsApp</h3>
+        <div class="form-row"><label>Your name<input id="waName" autocomplete="name" required></label><label>Your WhatsApp number (optional)<input id="waPhone" type="tel" autocomplete="tel"></label></div>
+        <label>Your message<textarea id="waMsg" rows="5" maxlength="800" required></textarea></label>
+        <p class="form-err" id="waErr" role="alert"></p>
+        <button class="button wa" type="submit">Send to WhatsApp ↗</button>
+        <p class="form-note" id="waNote" role="status" aria-live="polite">This opens WhatsApp with your message prepared. Nothing is sent until you press Send there, and nothing is stored or transmitted by this website.</p>
       </form>
+
     </section>
   </main>
   <footer class="site-footer"><a class="brand" href="#home">IBRAHIM<span>.AMIN</span></a><p>© <span id="year"></span> Ibrahim Amin · Software · Systems · Innovation</p><a href="#home">Back to top ↑</a></footer>
+  <dialog id="modDlg" class="mod-dlg" aria-labelledby="modTitle">
+    <div class="mod-frame"><button type="button" class="mod-close" aria-label="Close module and return to the laboratory">×</button>
+      <div class="mod-viz" id="modViz" role="img" aria-label="Concept visualization of the module"></div>
+      <div class="mod-body">
+        <p class="eyebrow" id="modCat"></p><h3 id="modTitle"></h3><p><span class="status" id="modStatus"></span></p>
+        <section><h4>Overview</h4><p id="modOv"></p></section>
+        <section><h4>Technologies</h4><div class="chips" id="modTech"></div></section>
+        <section data-f="purpose" hidden><h4>Purpose</h4><p></p></section><section data-f="problem" hidden><h4>Problem addressed</h4><p></p></section><section data-f="approach" hidden><h4>Technical approach</h4><p></p></section><section data-f="roadmap" hidden><h4>Roadmap</h4><p></p></section>
+        <p class="form-note">Visualization is an original concept graphic, not a screenshot. Source code: see public repositories on GitHub where available.</p>
+        <div class="mod-actions"><button type="button" class="button secondary" id="modPrev">← Previous</button><a class="button secondary" href="https://github.com/057ibrahim" target="_blank" rel="noopener noreferrer">GitHub ↗</a><button type="button" class="button primary" id="modNext">Next module →</button></div>
+      </div></div>
+  </dialog>
+  <nav class="lab-hud" aria-label="Laboratory areas"><button type="button" data-go="home" class="on"><i></i><span>Core</span></button><button type="button" data-go="projects"><i></i><span>Modules</span></button><button type="button" data-go="security"><i></i><span>Security</span></button><button type="button" data-go="contact"><i></i><span>Contact</span></button></nav>
+  <script src="config.js"></script>
+  <script src="whatsapp.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
